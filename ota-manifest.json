@@ -1,8 +1,184 @@
 {
   "version": "1.0.0",
   "url": "https://nader1414518.github.io/brimli-ota/releases/brimli-v1.0.0.zip",
-  "sha256": "0291ee37b2a31336440d837f2da5b4dc9c4e07cd49abb80c10976b0221c9c2e2",
+  "sha256": "c4e15cd77e7e4ac68bc01123080410fd7f76e8100b973c041b318a14e0fab609",
   "toysCount": 20,
   "minNativeVersion": "1.0.0",
-  "releaseNotes": "Brimli Playroom v1.0.0 (20 handcrafted Montessori toys)"
+  "releaseNotes": "Brimli Playroom v1.0.0 (20 handcrafted Montessori toys)",
+  "deltaFiles": [
+    {
+      "file_name": "assets/ActivityShell-D0rNzmu4.js",
+      "file_hash": "3b68ba76685bbff217ec2b5d3273bf7d9cfa259f1db0aa0c4b483c78f0e5cbd6",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/3b68ba76685bbff217ec2b5d3273bf7d9cfa259f1db0aa0c4b483c78f0e5cbd6",
+      "size": 4873
+    },
+    {
+      "file_name": "assets/AnimalMeadowActivity-G0x4WjAd.js",
+      "file_hash": "6d29953c82c6e286e9aba9933fa5082d534091f9b23f2f786bd74845f14841ef",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/6d29953c82c6e286e9aba9933fa5082d534091f9b23f2f786bd74845f14841ef",
+      "size": 5105
+    },
+    {
+      "file_name": "assets/BeadLoomActivity-A2FfwSYO.js",
+      "file_hash": "ceb1383ccbb828d31de8c0d065608df7c9abc048c9256c34e25c76cb7c303690",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/ceb1383ccbb828d31de8c0d065608df7c9abc048c9256c34e25c76cb7c303690",
+      "size": 4886
+    },
+    {
+      "file_name": "assets/BusyBoardActivity-gTs-Miz-.js",
+      "file_hash": "5490ddb05166e9b40b04ed537bcef2ebe35d06369fbdc306a70c28b4b4a660e0",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/5490ddb05166e9b40b04ed537bcef2ebe35d06369fbdc306a70c28b4b4a660e0",
+      "size": 6978
+    },
+    {
+      "file_name": "assets/ColorMixingActivity-BhJ4T-un.js",
+      "file_hash": "a3dc8551be0333ee7cb833ad5a56ae9097ee433fad71a7d83b4741c961641b61",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/a3dc8551be0333ee7cb833ad5a56ae9097ee433fad71a7d83b4741c961641b61",
+      "size": 5771
+    },
+    {
+      "file_name": "assets/CountingAbacusActivity-D-sebkDN.js",
+      "file_hash": "8bd0249f3ea1a7c6ae0f3c684b6045b545098f309ddb593a1820a751d4f8c5da",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/8bd0249f3ea1a7c6ae0f3c684b6045b545098f309ddb593a1820a751d4f8c5da",
+      "size": 2765
+    },
+    {
+      "file_name": "assets/CozyFriendsActivity-44go0IPv.js",
+      "file_hash": "18fb00c1ac9172bf50aedc14ece422e94274837f21d1268af83c35b403e0a44e",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/18fb00c1ac9172bf50aedc14ece422e94274837f21d1268af83c35b403e0a44e",
+      "size": 19152
+    },
+    {
+      "file_name": "assets/HarvestBasketActivity-BIIz1rsk.js",
+      "file_hash": "4ff20e644e533faa93744aff6dc3580cc84c91dd175eefa2b3f3948eca8cbd00",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/4ff20e644e533faa93744aff6dc3580cc84c91dd175eefa2b3f3948eca8cbd00",
+      "size": 6248
+    },
+    {
+      "file_name": "assets/index-CBn7yBGy.css",
+      "file_hash": "4a76492ae75cf7b2f9ea3170ab1f19b5fb38f634dd8a7d7c52da99d2301392ba",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/4a76492ae75cf7b2f9ea3170ab1f19b5fb38f634dd8a7d7c52da99d2301392ba",
+      "size": 6529
+    },
+    {
+      "file_name": "assets/index-CUVTmYIA.js",
+      "file_hash": "36bc7bf3c4da452ab38c066e0ce24ebb1d07adc888d702e0b6e51d1a7ad8aac1",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/36bc7bf3c4da452ab38c066e0ce24ebb1d07adc888d702e0b6e51d1a7ad8aac1",
+      "size": 144174
+    },
+    {
+      "file_name": "assets/LittleKitchenActivity-C26W9iK0.js",
+      "file_hash": "42d4e064ac589cb5ace47c1d362110c8dceaf96fcb435d35ae5cae05e57291a6",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/42d4e064ac589cb5ace47c1d362110c8dceaf96fcb435d35ae5cae05e57291a6",
+      "size": 8653
+    },
+    {
+      "file_name": "assets/MarbleRunActivity-B1lOExFT.js",
+      "file_hash": "113e15448b8b19b0ffccc0dfcc483eb747a45213e32f51ad120b32495f576699",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/113e15448b8b19b0ffccc0dfcc483eb747a45213e32f51ad120b32495f576699",
+      "size": 4957
+    },
+    {
+      "file_name": "assets/MosaicTilesActivity-0yR6IQi3.js",
+      "file_hash": "7cf1c3f7ea5c4a85cc267c154df418a9d831d2e13f422ce804508e262c63846b",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/7cf1c3f7ea5c4a85cc267c154df418a9d831d2e13f422ce804508e262c63846b",
+      "size": 4417
+    },
+    {
+      "file_name": "assets/MusicBoxActivity-BvH6VE2C.js",
+      "file_hash": "3633dc1c84d82ad67d475dc471ad23e2c9e96e813430c09f31df9c2e1f7eda56",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/3633dc1c84d82ad67d475dc471ad23e2c9e96e813430c09f31df9c2e1f7eda56",
+      "size": 7980
+    },
+    {
+      "file_name": "assets/NightSkyActivity-BgSzxgMg.js",
+      "file_hash": "175e5ddfc3f5bca5642494c4519cef88bd952347694bbbf898a7adbee855582d",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/175e5ddfc3f5bca5642494c4519cef88bd952347694bbbf898a7adbee855582d",
+      "size": 5138
+    },
+    {
+      "file_name": "assets/PegBoardActivity-BLQukF_H.js",
+      "file_hash": "9d406f905cc83c0f9e5c10d20cd784b15e98f4d7496823fdb39984d8c1050d19",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/9d406f905cc83c0f9e5c10d20cd784b15e98f4d7496823fdb39984d8c1050d19",
+      "size": 11229
+    },
+    {
+      "file_name": "assets/PondBoatsActivity-BzgVYqPh.js",
+      "file_hash": "08de3cc25d94231e1989a3c5863c2103384e8301865ba983db786aa3438f3047",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/08de3cc25d94231e1989a3c5863c2103384e8301865ba983db786aa3438f3047",
+      "size": 4759
+    },
+    {
+      "file_name": "assets/SandTrayActivity-CkGPNVG6.js",
+      "file_hash": "a72160addddd80fd51f2dd267f184e7293638c7a8c773439810c448c675c926b",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/a72160addddd80fd51f2dd267f184e7293638c7a8c773439810c448c675c926b",
+      "size": 5761
+    },
+    {
+      "file_name": "assets/ShadowTheaterActivity-B5FgnZCB.js",
+      "file_hash": "67ef24ec590c2480f0474675b06b65f3a68b6d6c54f5883567308e5a04089480",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/67ef24ec590c2480f0474675b06b65f3a68b6d6c54f5883567308e5a04089480",
+      "size": 5517
+    },
+    {
+      "file_name": "assets/StackingRingsActivity-Bpac3pY1.js",
+      "file_hash": "bf52d01d81005652bf366513742483c1a478bbb6a12f5f0072ee287e7f8c36a6",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/bf52d01d81005652bf366513742483c1a478bbb6a12f5f0072ee287e7f8c36a6",
+      "size": 4436
+    },
+    {
+      "file_name": "assets/vendor-capacitor-CeHM4W1v.js",
+      "file_hash": "fd4d4f29455ddd32389fe40166574e6fc56db5d4513c0c3ff06a0b64f31cf0c5",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/fd4d4f29455ddd32389fe40166574e6fc56db5d4513c0c3ff06a0b64f31cf0c5",
+      "size": 22543
+    },
+    {
+      "file_name": "assets/vendor-icons-D52i63lz.js",
+      "file_hash": "75efd2fd8c1c8ff18c9103c6e94ec810cf08bc0285cf28737117fd65b909d8a4",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/75efd2fd8c1c8ff18c9103c6e94ec810cf08bc0285cf28737117fd65b909d8a4",
+      "size": 12810
+    },
+    {
+      "file_name": "assets/vendor-motion-g6Gw8U3z.js",
+      "file_hash": "33a6f7e5bb715d72bd50e3171109f23b91430e579bc6e7a516c8d131e8dc3cb1",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/33a6f7e5bb715d72bd50e3171109f23b91430e579bc6e7a516c8d131e8dc3cb1",
+      "size": 129269
+    },
+    {
+      "file_name": "assets/vendor-physics-BCrl3Zv0.js",
+      "file_hash": "19e0a0aeef1d84c819da42de6169f516d54c7dc23fd3f131cecfa734d2e28a48",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/19e0a0aeef1d84c819da42de6169f516d54c7dc23fd3f131cecfa734d2e28a48",
+      "size": 85579
+    },
+    {
+      "file_name": "assets/vendor-react-BY2fAu7-.js",
+      "file_hash": "0bb5af0d9750ff0c2905e06b5ce61c80faa2fe34fb6e6d07de5580e194938b25",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/0bb5af0d9750ff0c2905e06b5ce61c80faa2fe34fb6e6d07de5580e194938b25",
+      "size": 223353
+    },
+    {
+      "file_name": "assets/WeatherGardenActivity-RkcrDpUr.js",
+      "file_hash": "fc8f3734b12a36d550b521afa302cd5be9e0a588df349f8cedd6d438f760c841",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/fc8f3734b12a36d550b521afa302cd5be9e0a588df349f8cedd6d438f760c841",
+      "size": 13602
+    },
+    {
+      "file_name": "assets/WoodenTowersActivity-Ca8H4J1g.js",
+      "file_hash": "132ebfb362fe7a98c9c7c47753ecf84f267347ddb9713f8465378b5ec2ae415f",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/132ebfb362fe7a98c9c7c47753ecf84f267347ddb9713f8465378b5ec2ae415f",
+      "size": 10673
+    },
+    {
+      "file_name": "assets/WoodenTrainActivity-DaWqwkch.js",
+      "file_hash": "d82e89dcad73ff2cdf15a95a787cb7ca939b05c2bcf4a90473326b7c58b248cd",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/d82e89dcad73ff2cdf15a95a787cb7ca939b05c2bcf4a90473326b7c58b248cd",
+      "size": 7468
+    },
+    {
+      "file_name": "index.html",
+      "file_hash": "49f4b758fc30dc4c9e986296f7cc2816e26f5d9dc6fda52d6dacb1ff311373c8",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/49f4b758fc30dc4c9e986296f7cc2816e26f5d9dc6fda52d6dacb1ff311373c8",
+      "size": 1454
+    }
+  ]
 }
