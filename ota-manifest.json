@@ -1,11 +1,17 @@
 {
   "version": "1.0.0",
   "url": "https://nader1414518.github.io/brimli-ota/releases/brimli-v1.0.0.zip",
-  "sha256": "c4e15cd77e7e4ac68bc01123080410fd7f76e8100b973c041b318a14e0fab609",
+  "sha256": "95bb79f6126b29261f2c6efe3a47ea0c4eb6c9b8706e727095cf5e8153ac11c4",
   "toysCount": 20,
   "minNativeVersion": "1.0.0",
   "releaseNotes": "Brimli Playroom v1.0.0 (20 handcrafted Montessori toys)",
   "deltaFiles": [
+    {
+      "file_name": "apple-touch-icon.png",
+      "file_hash": "da8cb3c860f0fff0ac797a6822b1d57d95e7e4eec1b337992652d4d7cff8ed74",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/da8cb3c860f0fff0ac797a6822b1d57d95e7e4eec1b337992652d4d7cff8ed74",
+      "size": 36604
+    },
     {
       "file_name": "assets/ActivityShell-D0rNzmu4.js",
       "file_hash": "3b68ba76685bbff217ec2b5d3273bf7d9cfa259f1db0aa0c4b483c78f0e5cbd6",
@@ -175,10 +181,16 @@
       "size": 7468
     },
     {
+      "file_name": "favicon.png",
+      "file_hash": "a3e380b843325571ecf5dc31a888c1576ee2b58498a94abcbc36342a45047bb7",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/a3e380b843325571ecf5dc31a888c1576ee2b58498a94abcbc36342a45047bb7",
+      "size": 5306
+    },
+    {
       "file_name": "index.html",
-      "file_hash": "49f4b758fc30dc4c9e986296f7cc2816e26f5d9dc6fda52d6dacb1ff311373c8",
-      "download_url": "https://nader1414518.github.io/brimli-ota/files/49f4b758fc30dc4c9e986296f7cc2816e26f5d9dc6fda52d6dacb1ff311373c8",
-      "size": 1454
+      "file_hash": "08f37e08078bb937dbb72fda037b035c0e42cfd54b26c1346649478ea6e83631",
+      "download_url": "https://nader1414518.github.io/brimli-ota/files/08f37e08078bb937dbb72fda037b035c0e42cfd54b26c1346649478ea6e83631",
+      "size": 1580
     }
   ]
 }
